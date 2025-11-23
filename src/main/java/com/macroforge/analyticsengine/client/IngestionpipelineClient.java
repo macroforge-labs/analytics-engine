@@ -10,7 +10,7 @@ public class IngestionpipelineClient {
 
     public String fetchIngestionpipeline(String id) {
         return client.get()
-                .uri("/ingestionpipeline/" + id)
+                .uri("/v2/ingestionpipeline/" + id)
                 .retrieve()
                 .bodyToMono(String.class)
                 .block();
